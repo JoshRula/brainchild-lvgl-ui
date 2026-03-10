@@ -1,0 +1,15 @@
+.pio
+.vscode/.c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch
+.vscode/extensions
+.DS_Store
+*.o
+*.a
+*.so
+build/
+dist/
+*.egg-info/
+__pycache__/
+.env
+*.code-workspace
